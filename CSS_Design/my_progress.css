@@ -1,0 +1,78 @@
+/* General Settings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff5fa;
+  color: #222;
+}
+
+/* Header */
+header {
+  border-bottom: 1px solid #ffd6e9;
+}
+
+header h1 {
+  color: #d63384;
+  font-size: 38px;
+  font-weight: bold;
+}
+
+header p {
+  color: #666;
+  font-size: 17px;
+  margin-top: 5px;
+}
+
+/* Progress Section */
+.progress-section {
+  max-width: 900px;
+  margin: auto;
+}
+
+.progress-section h2 {
+  color: #d63384;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Progress Cards */
+.progress-card {
+  border: 1px solid #ffd6e9;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  transition: 0.3s;
+}
+
+.progress-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(214, 51, 132, 0.12);
+}
+
+.progress-card h3 {
+  color: #222;
+  font-size: 19px;
+  margin-bottom: 7px;
+}
+
+/* Bootstrap Progress Bar Customization */
+.progress {
+  height: 14px;
+  border-radius: 20px;
+  background-color: #ffe3ef;
+  margin-bottom: 6px;
+}
+
+.progress-bar {
+  background-color: #d63384;
+  border-radius: 20px;
+}
+
+.progress-card span {
+  color: #d63384;
+  font-weight: bold;
+}

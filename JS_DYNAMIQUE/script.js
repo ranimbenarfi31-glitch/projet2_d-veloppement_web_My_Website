@@ -1,0 +1,56 @@
+// Récupérer le bouton de changement de langue depuis le document HTML
+const langBtn = document.getElementById("langBtn");
+
+// Objet contenant les traductions en anglais et en français
+const translations = {
+  // Traductions en anglais
+  en: {
+    title: "Welcome to My TI Journey",
+    description: "Learning, Building & Growing in Tech.",
+
+    aboutTitle: "About Me",
+    aboutText:
+      "Hello! I'm a passionate TI student. I love coding, learning new technologies and creating creative projects.",
+   
+  },
+
+  // Traductions en français
+  fr: {
+    title: "Bienvenue dans Mon Parcours TI",
+    description: "Apprendre, créer et évoluer dans la technologie.",
+
+    aboutTitle: "À propos de moi",
+    aboutText:
+      "Bonjour ! Je suis une étudiante passionnée par l'informatique. J'aime programmer, apprendre de nouvelles technologies et créer des projets créatifs.",
+  
+  },
+};
+
+// Définir la langue initiale de la page : anglais
+let currentLang = "en";
+
+// Ajouter un événement au bouton lors d'un clic
+langBtn.addEventListener("click", function () {
+  // Changer la langue actuelle :
+  // Si la langue est anglaise, passer au français
+  // Sinon, revenir à l'anglais
+  currentLang = currentLang === "en" ? "fr" : "en";
+
+  // Parcourir toutes les traductions de la langue sélectionnée
+  for (const id in translations[currentLang]) {
+    // Rechercher dans le HTML l'élément qui possède cet ID
+    const element = document.getElementById(id);
+
+    // Vérifier si l'élément existe dans le document HTML
+    if (element) {
+      // Remplacer le texte de l'élément
+      // par la traduction correspondante
+      element.textContent = translations[currentLang][id];
+    }
+  }
+
+  // Modifier le texte du bouton selon la langue actuelle
+  // Afficher FR si la page est en anglais
+  // Afficher EN si la page est en français
+  langBtn.textContent = currentLang === "en" ? "FR" : "EN";
+});
