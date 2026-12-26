@@ -25,6 +25,12 @@ const translations = {
     tastyDescription:
       "A responsive restaurant website where customers can explore menus and order food online.",
     githubButton: "GitHub Repository",
+    
+    goalsTitle:"My Goals",
+    goals1:"Develop my TI skills and master several programming languages.",
+    goals2:"Create personal projects and improve my web development skills.",
+    goals3:"Become a skilled TI developer and build a successful professional career. 🩷",
+    
   },
 
   // Traductions en français
@@ -50,6 +56,11 @@ const translations = {
     tastyDescription:
       "Un site web de restaurant responsive permettant aux clients de consulter le menu et de commander en ligne.",
     githubButton: "Dépôt GitHub",
+    
+       goalsTitle:"Mes objectifs",
+    goals1: "Développer mes compétences en informatique et maîtriser plusieurs langages de programmation.",
+ goals2: "Créer des projets personnels et améliorer mes compétences en développement web.",
+ goals3: "Devenir une développeuse informatique compétente et réussir ma carrière professionnelle.",
   },
 };
 
