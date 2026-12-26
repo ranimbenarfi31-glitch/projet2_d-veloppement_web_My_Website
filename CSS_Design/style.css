@@ -140,6 +140,7 @@ header {
   font-size: 14px;
   color: #333;
 }
+
 /* =====================================
    5. Skills Section
 ===================================== */
@@ -181,4 +182,104 @@ header {
   color: #666;
   font-size: 14px;
   margin-top: 5px;
+}
+
+/* =====================================
+   6. Projects Section
+===================================== */
+
+.project-card {
+  background-color: white;
+  border: 1px solid #ffd6e9;
+  border-radius: 18px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 8px 20px rgba(214, 51, 132, 0.12);
+}
+
+.project-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  padding: 15px;
+}
+
+.project-card .card-title {
+  color: #d63384;
+  font-weight: bold;
+}
+
+.project-card .card-text {
+  color: #555;
+  line-height: 1.7;
+}
+
+.project-tech {
+  color: #d63384;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.project-btn {
+  background-color: #d63384;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+
+.project-btn:hover {
+  background-color: #b5266c;
+  color: white;
+}
+
+
+/* =====================================
+ 7. Responsive Design
+===================================== */
+
+/* Mobile Navigation */
+
+@media (max-width: 991px) {
+
+  .navbar-nav {
+    padding-top: 15px;
+    text-align: center;
+  }
+
+  .navbar-nav .nav-item {
+    margin-bottom: 8px;
+  }
+
+  .language-btn {
+    margin-top: 8px;
+  }
+}
+
+/* Small Screens */
+
+@media (max-width: 600px) {
+
+  #home h1 {
+    font-size: 32px;
+  }
+
+  .navbar .container {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .logo {
+    width: 100%;
+    text-align: center;
+  }
+
+  .navbar-nav {
+    justify-content: center;
+  }
 }

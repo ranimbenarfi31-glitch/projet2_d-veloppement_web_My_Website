@@ -20,6 +20,11 @@ const translations = {
     cppDescription: "Programming",
     pythonDescription: "Programming",
     githubDescription: "Version Control",
+
+    projectsTitle: "My Projects",
+    tastyDescription:
+      "A responsive restaurant website where customers can explore menus and order food online.",
+    githubButton: "GitHub Repository",
   },
 
   // Traductions en français
@@ -30,7 +35,7 @@ const translations = {
     aboutTitle: "À propos de moi",
     aboutText:
       "Bonjour ! Je suis une étudiante passionnée par l'informatique. J'aime programmer, apprendre de nouvelles technologies et créer des projets créatifs.",
-      
+
     skillsTitle: "Mes Compétences",
 
     htmlDescription: "Structure Web",
@@ -40,6 +45,11 @@ const translations = {
     cppDescription: "Programmation",
     pythonDescription: "Programmation",
     githubDescription: "Gestion de Versions",
+
+    projectsTitle: "Mes Projets",
+    tastyDescription:
+      "Un site web de restaurant responsive permettant aux clients de consulter le menu et de commander en ligne.",
+    githubButton: "Dépôt GitHub",
   },
 };
 
