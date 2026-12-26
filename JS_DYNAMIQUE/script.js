@@ -11,7 +11,15 @@ const translations = {
     aboutTitle: "About Me",
     aboutText:
       "Hello! I'm a passionate TI student. I love coding, learning new technologies and creating creative projects.",
-   
+
+    skillsTitle: "My Skills",
+    htmlDescription: "Web Structure",
+    cssDescription: "Web Design",
+    jsDescription: "Web Interactivity",
+    cDescription: "Programming",
+    cppDescription: "Programming",
+    pythonDescription: "Programming",
+    githubDescription: "Version Control",
   },
 
   // Traductions en français
@@ -22,7 +30,16 @@ const translations = {
     aboutTitle: "À propos de moi",
     aboutText:
       "Bonjour ! Je suis une étudiante passionnée par l'informatique. J'aime programmer, apprendre de nouvelles technologies et créer des projets créatifs.",
-  
+      
+    skillsTitle: "Mes Compétences",
+
+    htmlDescription: "Structure Web",
+    cssDescription: "Design Web",
+    jsDescription: "Interactivité Web",
+    cDescription: "Programmation",
+    cppDescription: "Programmation",
+    pythonDescription: "Programmation",
+    githubDescription: "Gestion de Versions",
   },
 };
 

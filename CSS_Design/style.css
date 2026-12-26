@@ -140,3 +140,45 @@ header {
   font-size: 14px;
   color: #333;
 }
+/* =====================================
+   5. Skills Section
+===================================== */
+
+.section-title {
+  color: #d63384;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.skill-card {
+  background-color: white;
+  border: 1px solid #ffd6e9;
+  border-radius: 18px;
+  transition: 0.3s;
+  align-items: center;
+  justify-content: center;
+}
+
+.skill-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 8px 20px rgba(214, 51, 132, 0.12);
+}
+
+.skill-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  margin: 15px auto;
+}
+
+.skill-card h3 {
+  color: #d63384;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.skill-card p {
+  color: #666;
+  font-size: 14px;
+  margin-top: 5px;
+}
