@@ -31,6 +31,12 @@ const translations = {
     goals2:"Create personal projects and improve my web development skills.",
     goals3:"Become a skilled TI developer and build a successful professional career. 🩷",
     
+    certificatesTitle:"My Certificates",
+    certificates1:"C Fundamentals",
+    certificates2:"Instructor: Kevin Spektor (CTO)",
+    certificates3:"Date: December 16, 2026",
+    certificates4:"Platform: Coddy.tech",
+    
   },
 
   // Traductions en français
@@ -61,6 +67,11 @@ const translations = {
     goals1: "Développer mes compétences en informatique et maîtriser plusieurs langages de programmation.",
  goals2: "Créer des projets personnels et améliorer mes compétences en développement web.",
  goals3: "Devenir une développeuse informatique compétente et réussir ma carrière professionnelle.",
+ certificatesTitle:"Mes Certifications",
+    certificates1:"Les bases du langage C",
+    certificates2:"Formateur / Formatrice: Kevin Spektor (CTO)",
+    certificates3:"Date : 16 décembre 2026",
+    certificates4:"Plateforme : Coddy.tech",
   },
 };
 
