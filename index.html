@@ -2,286 +2,299 @@
 <html lang="en">
 
 <head>
- <meta charset="UTF-8" />
- <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- 
- <title>My TI Journey</title>
- 
- <!-- Bootstrap CSS -->
- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
- 
- <!-- My Custom CSS -->
- <link rel="stylesheet" href="CSS_Design/style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>My TI Journey</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- My Custom CSS -->
+  <link rel="stylesheet" href="CSS_Design/style.css" />
 </head>
 
 <body>
- <!-- Home Section -->
- <section id="home" class="container-fluid text-center py-5">
-  <h1 id="title" class="display-4 fw-bold">Welcome to My TI Journey</h1>
-  
-  <p id="description" class="lead">Learning, Building & Growing in Tech.</p>
- </section>
- 
- <!-- Navigation Bar -->
- <header>
-  <nav class="navbar navbar-expand-lg">
-   <div class="container">
-    <!-- Logo -->
-    <a class="navbar-brand logo" href="#home"> My TI Journey </a>
-    
-    <!-- Menu Button -->
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
-     <span class="navbar-toggler-icon"></span>
-    </button>
-    
-    <!-- Navigation Links -->
-    <div class="collapse navbar-collapse" id="navbarMenu">
-     <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
-      <li class="nav-item">
-       <a class="nav-link" href="#home">Home</a>
-      </li>
-      
-      <li class="nav-item">
-       <a class="nav-link" href="#about">About</a>
-      </li>
-      
-      <li class="nav-item">
-       <a class="nav-link" href="#skills">Skills</a>
-      </li>
-      
-      <li class="nav-item">
-       <a class="nav-link" href="#projects">Projects</a>
-      </li>
-      
-      <li class="nav-item">
-       <button id="langBtn" class="btn language-btn" type="button">
-        FR
-       </button>
-      </li>
-     </ul>
-    </div>
-   </div>
-  </nav>
- </header>
- <!-- About Me Section -->
- <section id="about" class="container py-5">
-  <div class="row justify-content-center">
-   <div class="col-12 col-lg-8">
-    <div class="profile-card card text-center p-4 p-md-5">
-     <!-- <div class="profile-icon"><img src="DES_IMAGES/logo_pro.png" class="logo" alt="profile"> </div> -->
-     <div class="rounded-circle overflow-hidden">
-      <img src="DES_IMAGES/logo_pro.png" class="img-fluid rounded-circle w-50 h-50" alt="profile" />
-     </div>
-     <h2 id="aboutTitle">About Me</h2>
-     
-     <p id="aboutText">
-      Hello! I'm a passionate TI student. I love coding, learning new
-      technologies and creating creative projects.
-     </p>
-     
-     <div class="profile-info d-flex flex-wrap justify-content-center gap-2">
-      <span>💻 Web Development</span>
-      <span>🐍 Python</span>
-      <span>⚡ C Programming</span>
-     </div>
-    </div>
-   </div>
-  </div>
- </section>
- <!-- Skills Section -->
- <section id="skills" class="container py-5">
-  <h2 id="skillsTitle" class="section-title text-center mb-5">
-   Add My Skills section
-  </h2>
-  <div class="row g-4">
-   <!-- HTML -->
-   <div class="col-12 col-sm-6 col-lg-3">
-    <div class="card skill-card h-100 text-center p-3">
-     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML Logo" class="skill-logo" />
-     <h3>HTML</h3>
-     <p id="htmlDescription">Web Structure</p>
-    </div>
-   </div>
-   
-   <!-- CSS -->
-   <div class="col-12 col-sm-6 col-lg-3">
-    <div class="card skill-card h-100 text-center p-3">
-     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS Logo" class="skill-logo" />
-     <h3>CSS</h3>
-     <p id="cssDescription">Web Design</p>
-    </div>
-   </div>
-   
-   <!-- JavaScript -->
-   <div class="col-12 col-sm-6 col-lg-3">
-    <div class="card skill-card h-100 text-center p-3">
-     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript Logo" class="skill-logo" />
-     <h3>JavaScript</h3>
-     <p id="jsDescription">Web Interactivity</p>
-    </div>
-   </div>
-   
-   <!-- C -->
-   <div class="col-12 col-sm-6 col-lg-3">
-    <div class="card skill-card h-100 text-center p-3">
-     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C Logo" class="skill-logo" />
-     <h3>C</h3>
-     <p id="cDescription">Programming</p>
-    </div>
-   </div>
-   
-   <!-- C++ -->
-   <div class="col-12 col-sm-6 col-lg-3">
-    <div class="card skill-card h-100 text-center p-3">
-     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++ Logo" class="skill-logo" />
-     <h3>C++</h3>
-     <p id="cppDescription">Programming</p>
-    </div>
-   </div>
-   
-   <!-- Python -->
-   <div class="col-12 col-sm-6 col-lg-3">
-    <div class="card skill-card h-100 text-center p-3">
-     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python Logo" class="skill-logo" />
-     <h3>Python</h3>
-     <p id="pythonDescription">Programming</p>
-    </div>
-   </div>
-   
-   <!-- Git & GitHub -->
-   <div class="col-12 col-sm-6 col-lg-3">
-    <div class="card skill-card h-100 text-center p-3">
-     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub Logo" class="skill-logo" />
-     <h3>Git & GitHub</h3>
-     <p id="githubDescription">Version Control</p>
-    </div>
-   </div>
-  </div>
- </section>
- <!-- Projects Section -->
- <section id="projects" class="container py-5">
-  <h2 class="section-title text-center mb-5" id="projectsTitle">
-   My Projects
-  </h2>
-  
-  <div class="row justify-content-center">
-   <div class="col-12 col-md-8 col-lg-6">
-    <div class="card project-card h-100">
-     <img src="DES_IMAGES/Logo.png" class="card-img-top" alt="TastyBite Logo" />
-     
-     <div class="card-body text-center">
-      <h3 class="card-title">TastyBite 🍔</h3>
-      
-      <p class="card-text" id="tastyDescription">
-       A responsive restaurant website where customers can explore
-       menus and order food online.
-      </p>
-      
-      <p class="project-tech">HTML5 | CSS3 | JavaScript | Bootstrap</p>
-      
-      <a href="https://github.com/ranimbenarfi31-glitch/projet1_Dveloppement_Web" target="_blank" class="btn project-btn">
-       <span id="githubButton">GitHub Repository</span>
-      </a>
-     </div>
-    </div>
-   </div>
-  </div>
- </section>
- <!-- Goals Section -->
- <section id="goals" class="container py-5">
-  <h2 class="section-title text-center mb-5" id="goalsTitle">
-   My Goals
-  </h2>
-  
-  <div class="row justify-content-center">
-   <div class="col-12 col-md-8 col-lg-6">
-    <div class="card project-card h-100">
-     <div class="card-body text-center">
-      <h3 class="card-title">2027</h3>
-      <ol class="text-start">
-       <li>
-        <div class="card mb-3">
-         <div class="card-body">
-          <p class="card-text" id="goals1">
-           Develop my TI skills and master several programming languages.
-          </p>
-         </div>
+  <!-- Home Section -->
+  <section id="home" class="container-fluid text-center py-5">
+    <h1 id="title" class="display-4 fw-bold">Welcome to My TI Journey</h1>
+
+    <p id="description" class="lead">Learning, Building & Growing in Tech.</p>
+  </section>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand logo" href="#home"> My TI Journey </a>
+
+        <!-- Menu Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+          aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+
+            <li class="nav-item">
+              <button id="langBtn" class="btn language-btn" type="button">
+                FR
+              </button>
+            </li>
+          </ul>
         </div>
-       </li>
-       <li>
-        <div class="card mb-3">
-         <div class="card-body">
-          <p class="card-text" id="goals2">Create personal projects and improve my web development skills.
+      </div>
+    </nav>
+  </header>
+  <!-- About Me Section -->
+  <section id="about" class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-8">
+        <div class="profile-card card text-center p-4 p-md-5">
+          <!-- <div class="profile-icon"><img src="DES_IMAGES/logo_pro.png" class="logo" alt="profile"> </div> -->
+          <div class="rounded-circle overflow-hidden">
+            <img src="DES_IMAGES/logo_pro.png" class="img-fluid rounded-circle w-50 h-50" alt="profile" />
+          </div>
+          <h2 id="aboutTitle">About Me</h2>
+
+          <p id="aboutText">
+            Hello! I'm a passionate TI student. I love coding, learning new
+            technologies and creating creative projects.
           </p>
-       </li>
-       <li>
-        <div class="card mb-3">
-         <div class="card-body">
-          <p class="card-text" id="goals3">Become a skilled TI developer and build a successful professional career. 🩷
-          </p>
-         </div>
+
+          <div class="profile-info d-flex flex-wrap justify-content-center gap-2">
+            <span>💻 Web Development</span>
+            <span>🐍 Python</span>
+            <span>⚡ C Programming</span>
+          </div>
         </div>
-       </li>
-      </ol>
-      
-     </div>
+      </div>
     </div>
-   </div>
-  </div>
-  
- </section>
-<!-- My Certificates Section -->
-<section id="certificates" class="container py-5">
- 
- <h2 class="section-title text-center mb-5" id="certificatesTitle">
-  My Certificates
- </h2>
- 
- <div class="row justify-content-center">
-  
-  <div class="col-12 col-md-8 col-lg-6">
-   
-   <div class="card project-card h-100">
-    <div class="card-body text-center">
-     
-     <h3 class="card-title" id="certificates1">C Fundamentals</h3>
-     
-     <div class="card mb-3">
-      <div class="card-body">
-       <p class="card-text" id="certificates2">
-        Instructor: Kevin Spektor (CTO)
-       </p>
+  </section>
+  <!-- Skills Section -->
+  <section id="skills" class="container py-5">
+    <h2 id="skillsTitle" class="section-title text-center mb-5">
+      Add My Skills section
+    </h2>
+    <div class="row g-4">
+      <!-- HTML -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card skill-card h-100 text-center p-3">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML Logo"
+            class="skill-logo" />
+          <h3>HTML</h3>
+          <p id="htmlDescription">Web Structure</p>
+        </div>
       </div>
-     </div>
-     
-     <div class="card mb-3">
-      <div class="card-body">
-       <p class="card-text" id="certificates3">
-        Date: December 16, 2026
-       </p>
+
+      <!-- CSS -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card skill-card h-100 text-center p-3">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS Logo"
+            class="skill-logo" />
+          <h3>CSS</h3>
+          <p id="cssDescription">Web Design</p>
+        </div>
       </div>
-     </div>
-     
-     <div class="card mb-3">
-      <div class="card-body">
-       <p class="card-text" id="certificates4">
-        Platform: Coddy.tech
-       </p>
+
+      <!-- JavaScript -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card skill-card h-100 text-center p-3">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+            alt="JavaScript Logo" class="skill-logo" />
+          <h3>JavaScript</h3>
+          <p id="jsDescription">Web Interactivity</p>
+        </div>
       </div>
-     </div>
-     
+
+      <!-- C -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card skill-card h-100 text-center p-3">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C Logo"
+            class="skill-logo" />
+          <h3>C</h3>
+          <p id="cDescription">Programming</p>
+        </div>
+      </div>
+
+      <!-- C++ -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card skill-card h-100 text-center p-3">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
+            alt="C++ Logo" class="skill-logo" />
+          <h3>C++</h3>
+          <p id="cppDescription">Programming</p>
+        </div>
+      </div>
+
+      <!-- Python -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card skill-card h-100 text-center p-3">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+            alt="Python Logo" class="skill-logo" />
+          <h3>Python</h3>
+          <p id="pythonDescription">Programming</p>
+        </div>
+      </div>
+
+      <!-- Git & GitHub -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card skill-card h-100 text-center p-3">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+            alt="GitHub Logo" class="skill-logo" />
+          <h3>Git & GitHub</h3>
+          <p id="githubDescription">Version Control</p>
+        </div>
+      </div>
     </div>
-   </div>
-   
-  </div>
- </div>
- 
-</section>
- <!-- JavaScript -->
- 
- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
- 
- <script src="JS_DYNAMIQUE/script.js"></script>
+  </section>
+  <!-- Projects Section -->
+  <section id="projects" class="container py-5">
+    <h2 class="section-title text-center mb-5" id="projectsTitle">
+      My Projects
+    </h2>
+
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6">
+        <div class="card project-card h-100">
+          <img src="DES_IMAGES/Logo.png" class="card-img-top" alt="TastyBite Logo" />
+
+          <div class="card-body text-center">
+            <h3 class="card-title">TastyBite 🍔</h3>
+
+            <p class="card-text" id="tastyDescription">
+              A responsive restaurant website where customers can explore
+              menus and order food online.
+            </p>
+
+            <p class="project-tech">HTML5 | CSS3 | JavaScript | Bootstrap</p>
+
+            <a href="https://github.com/ranimbenarfi31-glitch/projet1_Dveloppement_Web" target="_blank"
+              class="btn project-btn">
+              <span id="githubButton">GitHub Repository</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Goals Section -->
+  <section id="goals" class="container py-5">
+    <h2 class="section-title text-center mb-5" id="goalsTitle">
+      My Goals
+    </h2>
+
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6">
+        <div class="card project-card h-100">
+          <div class="card-body text-center">
+            <h3 class="card-title">2027</h3>
+            <ol class="text-start">
+              <li>
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <p class="card-text" id="goals1">
+                      Develop my TI skills and master several programming languages.
+                    </p>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <p class="card-text" id="goals2">Create personal projects and improve my web development skills.
+                    </p>
+              </li>
+              <li>
+                <div class="card mb-3">
+                  <div class="card-body">
+                    <p class="card-text" id="goals3">Become a skilled TI developer and build a successful professional
+                      career. 🩷
+                    </p>
+                  </div>
+                </div>
+              </li>
+            </ol>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <!-- My Certificates Section -->
+  <section id="certificates" class="container py-5">
+
+    <h2 class="section-title text-center mb-5" id="certificatesTitle">
+      My Certificates
+    </h2>
+
+    <div class="row justify-content-center">
+
+      <div class="col-12 col-md-8 col-lg-6">
+
+        <div class="card project-card h-100">
+          <div class="card-body text-center">
+
+            <h3 class="card-title" id="certificates1">C Fundamentals</h3>
+
+            <div class="card mb-3">
+              <div class="card-body">
+                <p class="card-text" id="certificates2">
+                  Instructor: Kevin Spektor (CTO)
+                </p>
+              </div>
+            </div>
+
+            <div class="card mb-3">
+              <div class="card-body">
+                <p class="card-text" id="certificates3">
+                  Date: December 16, 2026
+                </p>
+              </div>
+            </div>
+
+            <div class="card mb-3">
+              <div class="card-body">
+                <p class="card-text" id="certificates4">
+                  Platform: Coddy.tech
+                </p>
+              </div>
+            </div>
+            <a href="https://coddy.tech/certifications/ar/KU9edU-c-0xW5Z9" target="_blank" rel="noopener noreferrer"
+              class="btn">
+              View Certificate
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+  <!-- JavaScript -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="JS_DYNAMIQUE/script.js"></script>
 </body>
 
 </html>

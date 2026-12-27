@@ -238,6 +238,10 @@ header {
   color: white;
 }
 
+.btn {
+  background-color: #d63384;
+  color: white;
+}
 
 /* =====================================
  7. Responsive Design
