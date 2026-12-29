@@ -249,13 +249,71 @@
 
   </section>
   <!-- My Certificates Section -->
-  <section id="certificates" class="container py-5">
+  <section id="certificates" class="container py-5" >
 
     <h2 class="section-title text-center mb-5" id="certificatesTitle">
       My Certificates
     </h2>
 
-    <div class="row justify-content-center">
+<button id="addCertificateBtn" class="btn">
+  Add Certificate +
+</button>
+
+
+<!-- Add Certificate Modal -->
+<div class="modal fade" id="certificateModal" tabindex="-1">
+
+  <div class="modal-dialog modal-dialog-centered">
+
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Add New Certificate</h5>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="modal">
+        </button>
+      </div>
+
+      <div class="modal-body">
+
+        <form id="certificateForm">
+
+          <label>Certificate Name:</label>
+          <input type="text" id="certName" class="form-control mb-3" required>
+
+          <label>Instructor:</label>
+          <input type="text" id="instructor" class="form-control mb-3" required>
+
+          <label>Date:</label>
+          <input type="date" id="certDate" class="form-control mb-3" required>
+
+          <label>Platform:</label>
+          <input type="text" id="platform" class="form-control mb-3" required>
+
+          <label>Certificate Image URL:</label>
+          <input type="text" id="certImage" class="form-control mb-3" required>
+
+          <label>Certificate Link:</label>
+          <input type="url" id="certLink" class="form-control mb-3">
+
+          <button type="submit" class="btn btn-primary">
+            Save Certificate
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+
+    <div class="row justify-content-center" id="certificatesList">
 
       <div class="Fundamentals col-12 col-md-8 col-lg-6">
 

@@ -143,3 +143,151 @@ themeBtn.addEventListener("click", function () {
   // Sauvegarder le choix
   localStorage.setItem("theme", currentTheme);
 });
+
+
+
+// hathy mta3 il formule
+
+
+const addCertificateBtn = document.getElementById("addCertificateBtn");
+
+const certificateModal = new bootstrap.Modal(
+  document.getElementById("certificateModal")
+);
+
+addCertificateBtn.addEventListener("click", function () {
+  certificateModal.show();
+});
+
+
+// Get the certificate form
+const certificateForm = document.getElementById("certificateForm");
+
+// Get the certificates container
+const certificatesList = document.getElementById("certificatesList");
+
+
+// Listen for form submission
+
+// Listen for form submission
+certificateForm.addEventListener("submit", function(event) {
+
+  // Prevent page reload
+  event.preventDefault();
+
+  // Get certificate information
+  const certName = document.getElementById("certName").value;
+  const instructor = document.getElementById("instructor").value;
+  const certDate = document.getElementById("certDate").value;
+  const platform = document.getElementById("platform").value;
+  const certImage = document.getElementById("certImage").value;
+  const certLink = document.getElementById("certLink").value;
+
+
+// Create the certificate column
+const column = document.createElement("div");
+column.className = "Fundamentals col-12 col-md-8 col-lg-6";
+
+// Create the main card
+const card = document.createElement("div");
+card.className = "card project-card h-100";
+
+// Create card body
+const cardBody = document.createElement("div");
+cardBody.className = "card-body text-center";
+
+// Create certificate title
+const title = document.createElement("h3");
+title.className = "card-title";
+title.textContent = certName;
+
+// Create instructor card
+const instructorCard = document.createElement("div");
+instructorCard.className = "card mb-3";
+
+const instructorBody = document.createElement("div");
+instructorBody.className = "card-body";
+
+const instructorText = document.createElement("p");
+instructorText.className = "card-text";
+instructorText.textContent = "Instructor: " + instructor;
+
+instructorBody.appendChild(instructorText);
+instructorCard.appendChild(instructorBody);
+
+// Create date card
+const dateCard = document.createElement("div");
+dateCard.className = "card mb-3";
+
+const dateBody = document.createElement("div");
+dateBody.className = "card-body";
+
+const dateText = document.createElement("p");
+dateText.className = "card-text";
+dateText.textContent = "Date: " + certDate;
+
+dateBody.appendChild(dateText);
+dateCard.appendChild(dateBody);
+
+// Create platform card
+const platformCard = document.createElement("div");
+platformCard.className = "card mb-3";
+
+const platformBody = document.createElement("div");
+platformBody.className = "card-body";
+
+const platformText = document.createElement("p");
+platformText.className = "card-text";
+platformText.textContent = "Platform: " + platform;
+
+platformBody.appendChild(platformText);
+platformCard.appendChild(platformBody);
+
+// Create certificate image
+const imageContainer = document.createElement("div");
+imageContainer.className = "mb-3";
+
+const image = document.createElement("img");
+image.src = certImage;
+image.alt = certName;
+image.className =
+  "img-fluid rounded shadow-sm border border-2 border-light";
+
+imageContainer.appendChild(image);
+
+// Create certificate link
+const link = document.createElement("a");
+
+if (certLink) {
+  link.href = certLink;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.className = "btn btn-a";
+  link.textContent = "View Certificate";
+}
+
+// Assemble the card
+cardBody.appendChild(title);
+cardBody.appendChild(instructorCard);
+cardBody.appendChild(dateCard);
+cardBody.appendChild(platformCard);
+cardBody.appendChild(imageContainer);
+
+if (certLink) {
+  cardBody.appendChild(link);
+}
+
+card.appendChild(cardBody);
+column.appendChild(card);
+
+// Add the card to the certificates section
+certificatesList.appendChild(column);
+
+
+  // Reset the form
+  certificateForm.reset();
+
+  // Close the modal
+  certificateModal.hide();
+
+});

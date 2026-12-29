@@ -310,6 +310,10 @@ background-color:var(--card-text-bg) ;
  #C1,#C2,#C3,#C4,#C5,#C6{
 background-color: var(--card-text-bg);
  }
+#addCertificateBtn{
+  background-color: #d63384;
+  color: white;
+}
 /* =====================================
  7. Responsive Design
 ===================================== */
