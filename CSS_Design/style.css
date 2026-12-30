@@ -378,6 +378,27 @@ header {
   }
 }
 
+
+/* =====================================
+   Search Certificate 
+===================================== */
+
+/* Search Input */
+#searchCertificate {
+  width: 220px;
+  padding: 10px 14px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+/* Search Input Focus */
+#searchCertificate:focus {
+  border-color: #d63384;
+  box-shadow: 0 0 8px rgba(214, 51, 132, 0.25);
+}
 #noResults {
   color: #d63384;
   text-align: center;

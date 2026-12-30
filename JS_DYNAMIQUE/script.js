@@ -420,7 +420,7 @@ function displayCertificate(cert) {
   deleteBtn.textContent = "Delete Certificate";
 
   // Add Bootstrap styling classes
-  deleteBtn.className = "btn btn-danger mt-3";
+  deleteBtn.className = "btn btn-a btn-danger mt-3 delete-static-certificate";
 
   // Add the delete button at the beginning of the card body
   cardBody.prepend(deleteBtn);
