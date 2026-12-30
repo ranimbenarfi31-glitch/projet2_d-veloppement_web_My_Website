@@ -21,29 +21,30 @@ body {
 
 /* Light Mode */
 :root {
-  --home-p-color:rgba(137, 137, 137, 0.903);
+  --home-p-color: rgba(137, 137, 137, 0.903);
   --bg-color: #fff5fa;
   --text-color: #d9d6d6;
   --card-bg: #f8d3f6;
-  --navbar-bg:#fe74f0;
+  --navbar-bg: #fe74f0;
   --border-color: #f1c6da;
-  --navbar-col:#000;
-  --card-text-bg:rgb(253, 218, 239);
-  --text-h:#d63384;;
+  --navbar-col: #000;
+  --card-text-bg: rgb(253, 218, 239);
+  --text-h: #d63384;
+  ;
 }
 
 /* Dark Mode */
 [data-theme="dark"] {
-  --home-p-color:#b6b6c4;
+  --home-p-color: #b6b6c4;
   --bg-color: #25253a;
   --text-color: #f5f5f5;
   --card-bg: #4f4f4f;
   --navbar-bg: #25253a;
   --border-color: #494965;
-  --navbar-col:white;
-  --card-text-bg:rgb(139, 144, 176);
-  --text-h:#e978b0;
- 
+  --navbar-col: white;
+  --card-text-bg: rgb(139, 144, 176);
+  --text-h: #e978b0;
+
 }
 
 
@@ -58,11 +59,11 @@ body {
 }
 
 #home h1 {
-  color:var(--text-h);
+  color: var(--text-h);
 }
 
 #home p {
-  color:var(--home-p-color);
+  color: var(--home-p-color);
   margin-top: 10px;
 }
 
@@ -91,13 +92,13 @@ header {
 }
 
 .logo {
-  color:var(--text-h);
+  color: var(--text-h);
   font-size: 22px;
   font-weight: bold;
 }
 
 .navbar-nav .nav-link {
-  color:  var(--navbar-col);
+  color: var(--navbar-col);
   font-weight: bold;
   transition: 0.3s;
 }
@@ -109,7 +110,7 @@ header {
 /* Language Button */
 
 .language-btn {
-  color:var(--text-h);
+  color: var(--text-h);
   color: white;
   border: none;
   padding: 9px 18px;
@@ -159,6 +160,7 @@ header {
   color: var(--text-color);
   border: 2px solid var(--border-color);
 }
+
 /* lil 3adi */
 .profile-card:hover {
   transform: translateY(-5px);
@@ -171,14 +173,14 @@ header {
 }
 
 .profile-card h2 {
-  color:var(--text-h);
+  color: var(--text-h);
   font-size: 30px;
   margin-bottom: 20px;
 }
 
 .profile-card p {
   line-height: 1.8;
-  color:var(--home-p-color);
+  color: var(--home-p-color);
 }
 
 /* Profile Information */
@@ -196,7 +198,7 @@ header {
 ===================================== */
 
 .section-title {
-  color:var(--text-h);
+  color: var(--text-h);
   font-size: 32px;
   font-weight: bold;
 }
@@ -220,13 +222,13 @@ header {
 }
 
 .skill-card h3 {
-  color:var(--text-h);
+  color: var(--text-h);
   font-size: 20px;
   margin-top: 10px;
 }
 
 .skill-card p {
- color: var(--home-p-color);
+  color: var(--home-p-color);
   font-size: 14px;
   margin-top: 5px;
 }
@@ -257,7 +259,7 @@ header {
 }
 
 .project-card .card-title {
-  color:var(--text-h);
+  color: var(--text-h);
   font-weight: bold;
 }
 
@@ -265,8 +267,9 @@ header {
   color: var(--home-p-color);
   line-height: 1.7;
 }
+
 .project-tech {
-  color:var(--text-h);
+  color: var(--text-h);
   font-size: 14px;
   font-weight: bold;
 }
@@ -281,18 +284,20 @@ header {
 }
 
 .project-btn:hover {
-  background-color:  white;
-  color:var(--text-h);
+  background-color: white;
+  color: var(--text-h);
 }
 
 .btn-a {
   background-color: #d63384;
   color: white;
 }
+
 .btn-a:hover {
-  background-color:  white;
+  background-color: white;
   color: #d63384;
 }
+
 /* .btn {
   background-color: #d63384;
   color: white;
@@ -304,16 +309,26 @@ header {
   height: auto;
 }
 
-#g1,#g2,#g3{
-background-color:var(--card-text-bg) ;
+#g1,
+#g2,
+#g3 {
+  background-color: var(--card-text-bg);
 }
- #C1,#C2,#C3,#C4,#C5,#C6{
-background-color: var(--card-text-bg);
- }
-#addCertificateBtn{
+
+#C1,
+#C2,
+#C3,
+#C4,
+#C5,
+#C6 {
+  background-color: var(--card-text-bg);
+}
+
+#addCertificateBtn {
   background-color: #d63384;
   color: white;
 }
+
 /* =====================================
  7. Responsive Design
 ===================================== */
@@ -334,7 +349,8 @@ background-color: var(--card-text-bg);
   .language-btn {
     margin-top: 8px;
   }
-  .Fundamentals{
+
+  .Fundamentals {
     margin-bottom: 20px;
   }
 }
@@ -360,5 +376,11 @@ background-color: var(--card-text-bg);
   .navbar-nav {
     justify-content: center;
   }
-  
+}
+
+#noResults {
+  color: #d63384;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 15px;
 }

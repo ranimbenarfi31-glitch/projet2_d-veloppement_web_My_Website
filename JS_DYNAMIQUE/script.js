@@ -1,15 +1,13 @@
-
 // =====================================
 // Language Switch (EN / FR)
 // =====================================
 
-// Récupérer le bouton de changement de langue
+// Get the language switch button from the HTML document
 const langBtn = document.getElementById("langBtn");
 
-// Objet contenant les traductions en anglais et en français
+// Object containing English and French translations
 const translations = {
-
-  // Traductions en anglais
+  // English Translations
   en: {
     title: "Welcome to My TI Journey",
     description: "Learning, Building & Growing in Tech.",
@@ -50,7 +48,7 @@ const translations = {
     certificates7: "Platform: Coddy.tech",
   },
 
-  // Traductions en français
+  // French Translations
   fr: {
     title: "Bienvenue dans Mon Parcours TI",
     description: "Apprendre, créer et évoluer dans la technologie.",
@@ -94,376 +92,402 @@ const translations = {
   },
 };
 
-// Définir la langue initiale de la page
+// Set the default language to English
 let currentLang = "en";
 
-// Ajouter un événement au bouton lors d'un clic
+// Add a click event to the language switch button
 langBtn.addEventListener("click", function () {
-
-  // Changer la langue actuelle
+  // Switch between English and French
   currentLang = currentLang === "en" ? "fr" : "en";
 
-  // Parcourir les traductions de la langue sélectionnée
+  // Loop through all translations of the selected language
   for (const id in translations[currentLang]) {
-
-    // Rechercher l'élément HTML qui possède cet ID
+    // Get the HTML element using its ID
     const element = document.getElementById(id);
 
-    // Vérifier si l'élément existe
+    // Check if the element exists before changing its content
     if (element) {
       element.textContent = translations[currentLang][id];
     }
   }
 
-  // Modifier le texte du bouton
+  // Update the language button text
   langBtn.textContent = currentLang === "en" ? "FR" : "EN";
 });
-
 
 // =====================================
 // Light / Dark Mode
 // =====================================
 
-// Récupérer le bouton Dark Mode
+// Get the Dark Mode button from the HTML document
 const themeBtn = document.getElementById("themeBtn");
 
-// Charger le thème sauvegardé dans localStorage
+// Get the saved theme from localStorage
+// If no theme is saved, use light mode by default
 let currentTheme = localStorage.getItem("theme") || "light";
 
-// Appliquer le thème initial
+// Apply the saved theme to the HTML document
 document.documentElement.setAttribute("data-theme", currentTheme);
 
-// Modifier l'icône selon le thème
+// Set the button icon according to the current theme
 themeBtn.textContent = currentTheme === "dark" ? "☀️" : "🌙";
 
-// Changer le thème lors du clic
+// Add a click event to switch between themes
 themeBtn.addEventListener("click", function () {
-
-  // Basculer entre Light et Dark Mode
+  // Toggle between light mode and dark mode
   currentTheme = currentTheme === "light" ? "dark" : "light";
 
-  // Appliquer le nouveau thème
+  // Apply the new theme to the document
   document.documentElement.setAttribute("data-theme", currentTheme);
 
-  // Modifier l'icône
+  // Update the button icon
   themeBtn.textContent = currentTheme === "dark" ? "☀️" : "🌙";
 
-  // Sauvegarder le choix dans localStorage
+  // Save the selected theme in localStorage
   localStorage.setItem("theme", currentTheme);
 });
-
 
 // =====================================
 // Add Certificate - Modal
 // =====================================
 
-// Récupérer le bouton Add Certificate
+// Get the Add Certificate button from HTML
 const addCertificateBtn = document.getElementById("addCertificateBtn");
 
-// Initialiser le Bootstrap Modal
+// Create a Bootstrap Modal instance
 const certificateModal = new bootstrap.Modal(
   document.getElementById("certificateModal")
 );
 
-// Afficher le formulaire lors du clic
+// Show the modal when the Add Certificate button is clicked
 addCertificateBtn.addEventListener("click", function () {
   certificateModal.show();
 });
-
 
 // =====================================
 // Certificate Form
 // =====================================
 
-// Récupérer le formulaire
+// Get the certificate form from HTML
 const certificateForm = document.getElementById("certificateForm");
 
-// Récupérer le conteneur des certificats
+// Get the container that holds all certificates
 const certificatesList = document.getElementById("certificatesList");
-
 
 // =====================================
 // localStorage - Certificates
 // =====================================
 
-// Charger les certificats sauvegardés
+// Load saved certificates from localStorage
+// If no certificates exist, create an empty array
 let savedCertificates =
   JSON.parse(localStorage.getItem("myCertificates")) || [];
-
 
 // =====================================
 // Delete Static Certificates
 // =====================================
 
-// Charger les certificats supprimés
+// Load the IDs of previously deleted static certificates
+// If no deleted certificates exist, use an empty array
 let deletedStaticCertificates =
   JSON.parse(localStorage.getItem("deletedStaticCertificates")) || [];
 
-
-// Masquer les certificats déjà supprimés
+// Loop through the deleted certificate IDs
 deletedStaticCertificates.forEach(function (id) {
+  // Find the certificate using its data-static-id attribute
+  const certificate = document.querySelector(`[data-static-id="${id}"]`);
 
-  const certificate = document.querySelector(
-    `[data-static-id="${id}"]`
-  );
-
+  // Remove the certificate if it exists in the HTML document
   if (certificate) {
     certificate.remove();
   }
 });
 
-
-// Écouter les clics sur les boutons Delete des certificats statiques
+// Listen for clicks inside the certificates container
 certificatesList.addEventListener("click", function (event) {
-
+  // Check if the clicked element is a static certificate delete button
   if (event.target.classList.contains("delete-static-certificate")) {
-
-    // Récupérer la carte concernée
+    // Find the parent column containing the certificate
     const column = event.target.closest("[data-static-id]");
 
+    // Check if the certificate column exists
     if (column) {
-
-      // Demander une confirmation
+      // Ask the user to confirm the deletion
       const confirmDelete = confirm(
         "Are you sure you want to delete this certificate?"
       );
 
+      // Continue only if the user confirms
       if (confirmDelete) {
-
-        // Récupérer l'identifiant du certificat
+        // Get the certificate ID from the data attribute
         const certificateId = column.dataset.staticId;
 
-        // Ajouter l'identifiant au tableau
+        // Add the deleted certificate ID to the array
         deletedStaticCertificates.push(certificateId);
 
-        // Sauvegarder les suppressions
+        // Save the updated deleted certificates array in localStorage
         localStorage.setItem(
           "deletedStaticCertificates",
           JSON.stringify(deletedStaticCertificates)
         );
 
-        // Supprimer la carte de la page
+        // Remove the certificate from the page
         column.remove();
       }
     }
   }
 });
 
-
 // =====================================
 // Display Certificate Function
 // =====================================
 
-// Fonction pour afficher un certificat
+// Create a function to display a certificate dynamically
+// The cert parameter contains the certificate information
 function displayCertificate(cert) {
-
-  // Créer la colonne du certificat
+  // Create the outer column for the certificate
   const column = document.createElement("div");
   column.className = "Fundamentals col-12 col-md-8 col-lg-6";
 
-  // Créer la carte principale
+  // Create the main Bootstrap card
   const card = document.createElement("div");
   card.className = "card project-card h-100";
 
-  // Créer le corps de la carte
+  // Create the card body
   const cardBody = document.createElement("div");
   cardBody.className = "card-body text-center";
 
-  // Créer le titre du certificat
+  // Create the certificate title
   const title = document.createElement("h3");
   title.className = "card-title";
   title.textContent = cert.name;
-
 
   // =====================================
   // Instructor Information
   // =====================================
 
-  // Créer la carte de l'instructeur
+  // Create the instructor information card
   const instructorCard = document.createElement("div");
   instructorCard.className = "card mb-3";
 
+  // Create the instructor card body
   const instructorBody = document.createElement("div");
   instructorBody.className = "card-body";
 
+  // Create a paragraph to display the instructor name
   const instructorText = document.createElement("p");
   instructorText.className = "card-text";
+
+  // Add the instructor information to the paragraph
   instructorText.textContent = "Instructor: " + cert.instructor;
 
+  // Add the paragraph to the instructor card body
   instructorBody.appendChild(instructorText);
-  instructorCard.appendChild(instructorBody);
 
+  // Add the instructor body to its card
+  instructorCard.appendChild(instructorBody);
 
   // =====================================
   // Date Information
   // =====================================
 
-  // Créer la carte de la date
+  // Create the date information card
   const dateCard = document.createElement("div");
   dateCard.className = "card mb-3";
 
+  // Create the date card body
   const dateBody = document.createElement("div");
   dateBody.className = "card-body";
 
+  // Create a paragraph to display the certificate date
   const dateText = document.createElement("p");
   dateText.className = "card-text";
+
+  // Add the certificate date to the paragraph
   dateText.textContent = "Date: " + cert.date;
 
+  // Add the paragraph to the date card body
   dateBody.appendChild(dateText);
-  dateCard.appendChild(dateBody);
 
+  // Add the date body to its card
+  dateCard.appendChild(dateBody);
 
   // =====================================
   // Platform Information
   // =====================================
 
-  // Créer la carte de la plateforme
+  // Create the platform information card
   const platformCard = document.createElement("div");
   platformCard.className = "card mb-3";
 
+  // Create the platform card body
   const platformBody = document.createElement("div");
   platformBody.className = "card-body";
 
+  // Create a paragraph to display the platform name
   const platformText = document.createElement("p");
   platformText.className = "card-text";
+
+  // Add the platform information to the paragraph
   platformText.textContent = "Platform: " + cert.platform;
 
+  // Add the paragraph to the platform card body
   platformBody.appendChild(platformText);
-  platformCard.appendChild(platformBody);
 
+  // Add the platform body to its card
+  platformCard.appendChild(platformBody);
 
   // =====================================
   // Certificate Image
   // =====================================
 
-  // Créer le conteneur de l'image
+  // Create a container for the certificate image
   const imageContainer = document.createElement("div");
   imageContainer.className = "mb-3";
 
-  // Créer l'image du certificat
+  // Create the certificate image element
   const image = document.createElement("img");
+
+  // Set the image source using the certificate image URL
   image.src = cert.image;
+
+  // Set alternative text for the image
   image.alt = cert.name;
-  image.className =
-    "img-fluid rounded shadow-sm border border-2 border-light";
 
+  // Add Bootstrap and custom CSS classes to the image
+  image.className = "img-fluid rounded shadow-sm border border-2 border-light";
+
+  // Add the image to its container
   imageContainer.appendChild(image);
-
 
   // =====================================
   // Certificate Link
   // =====================================
 
-  // Créer le lien pour consulter le certificat
+  // Create a link element to view the certificate
   const link = document.createElement("a");
 
+  // Check if the certificate has a link
   if (cert.link) {
+    // Set the certificate URL
     link.href = cert.link;
+
+    // Open the link in a new browser tab
     link.target = "_blank";
+
+    // Improve security when opening a new tab
     link.rel = "noopener noreferrer";
+
+    // Add CSS classes to the link
     link.className = "btn btn-a";
+
+    // Set the link text
     link.textContent = "View Certificate";
   }
-
 
   // =====================================
   // Assemble Certificate Card
   // =====================================
 
-  // Ajouter les éléments au corps de la carte
+  // Add the title to the certificate card body
   cardBody.appendChild(title);
+
+  // Add the instructor information
   cardBody.appendChild(instructorCard);
+
+  // Add the date information
   cardBody.appendChild(dateCard);
+
+  // Add the platform information
   cardBody.appendChild(platformCard);
+
+  // Add the certificate image
   cardBody.appendChild(imageContainer);
 
-  // Ajouter le lien seulement s'il existe
+  // Add the link only if it exists
   if (cert.link) {
     cardBody.appendChild(link);
   }
-
 
   // =====================================
   // Delete Certificate Button
   // =====================================
 
-  // Créer le bouton de suppression
+  // Create the delete button
   const deleteBtn = document.createElement("button");
 
-  // Définir le texte du bouton
+  // Set the button text
   deleteBtn.textContent = "Delete Certificate";
 
-  // Ajouter les classes CSS
+  // Add Bootstrap styling classes
   deleteBtn.className = "btn btn-danger mt-3";
 
-  // Ajouter le bouton au corps de la carte
+  // Add the delete button at the beginning of the card body
   cardBody.prepend(deleteBtn);
 
-
-  // Supprimer le certificat lors du clic
+  // Listen for clicks on the delete button
   deleteBtn.addEventListener("click", function () {
-
-    // Demander une confirmation
+    // Ask the user to confirm the deletion
     const confirmDelete = confirm(
       "Are you sure you want to delete this certificate?"
     );
 
+    // Continue only if the user confirms
     if (confirmDelete) {
-
-      // Rechercher le certificat dans le tableau
+      // Find the certificate position in the savedCertificates array
       const index = savedCertificates.indexOf(cert);
 
-      // Vérifier que le certificat existe dans le tableau
+      // Check if the certificate exists in the array
       if (index !== -1) {
-
-        // Supprimer le certificat du tableau
+        // Remove the certificate from the array
         savedCertificates.splice(index, 1);
 
-        // Mettre à jour localStorage
+        // Update localStorage with the new array
         localStorage.setItem(
           "myCertificates",
           JSON.stringify(savedCertificates)
         );
       }
 
-      // Supprimer la carte de la page
+      // Remove the certificate column from the page
       column.remove();
     }
   });
 
+  // =====================================
+  // Assemble and Display Certificate
+  // =====================================
 
-  // Assembler la carte
+  // Add the card body to the main card
   card.appendChild(cardBody);
+
+  // Add the main card to the outer column
   column.appendChild(card);
 
-  // Ajouter la carte à la section Certificates
+  // Add the completed certificate column to the certificates container
   certificatesList.appendChild(column);
 }
-
 
 // =====================================
 // Load Saved Certificates
 // =====================================
 
-// Parcourir les certificats sauvegardés
+// Loop through all certificates saved in localStorage
 savedCertificates.forEach(function (cert) {
-
-  // Afficher chaque certificat
+  // Display each saved certificate on the page
   displayCertificate(cert);
 });
-
 
 // =====================================
 // Form Submission
 // =====================================
 
-// Écouter l'événement submit du formulaire
+// Listen for the submit event on the certificate form
 certificateForm.addEventListener("submit", function (event) {
-
-  // Empêcher le rechargement de la page
+  // Prevent the page from reloading when the form is submitted
   event.preventDefault();
 
-  // Récupérer les informations du formulaire
+  // Get the values entered in the form fields
   const certName = document.getElementById("certName").value;
   const instructor = document.getElementById("instructor").value;
   const certDate = document.getElementById("certDate").value;
@@ -471,52 +495,91 @@ certificateForm.addEventListener("submit", function (event) {
   const certImage = document.getElementById("certImage").value;
   const certLink = document.getElementById("certLink").value;
 
-
   // =====================================
   // Create Certificate Object
   // =====================================
 
-  // Créer un objet contenant les informations du certificat
+  // Create an object containing all the new certificate information
   const newCertificate = {
     name: certName,
     instructor: instructor,
     date: certDate,
     platform: platform,
     image: certImage,
-    link: certLink
+    link: certLink,
   };
-
 
   // =====================================
   // Save Certificate in localStorage
   // =====================================
 
-  // Ajouter le nouveau certificat au tableau
+  // Add the new certificate object to the savedCertificates array
   savedCertificates.push(newCertificate);
 
-  // Convertir le tableau en JSON et le sauvegarder
-  localStorage.setItem(
-    "myCertificates",
-    JSON.stringify(savedCertificates)
-  );
-
+  // Convert the array into a JSON string and save it in localStorage
+  localStorage.setItem("myCertificates", JSON.stringify(savedCertificates));
 
   // =====================================
   // Display New Certificate
   // =====================================
 
-  // Afficher le nouveau certificat dans la page
+  // Display the newly added certificate on the page
   displayCertificate(newCertificate);
-
 
   // =====================================
   // Reset Form and Close Modal
   // =====================================
 
-  // Réinitialiser les champs du formulaire
+  // Clear all form fields
   certificateForm.reset();
 
-  // Fermer le formulaire Modal
+  // Close the Bootstrap modal
   certificateModal.hide();
+});
 
+// =====================================
+// Search Certificates
+// =====================================
+
+// Get the search input from the HTML document
+const searchCertificate = document.getElementById("searchCertificate");
+
+// Get the message element displayed when no certificate is found
+const noResults = document.getElementById("noResults");
+
+// Listen for the input event when the user types or deletes text
+searchCertificate.addEventListener("input", function () {
+  // Get the text entered by the user
+  // Remove extra spaces and convert the text to lowercase
+  const searchText = searchCertificate.value.trim().toLowerCase();
+
+  // Get all certificate elements inside the certificates container
+  const certificates = certificatesList.children;
+
+  // Create a variable to check if at least one matching certificate is found
+  // Initially, no matching certificate has been found
+  let found = false;
+
+  // Loop through all certificate elements one by one
+  for (let i = 0; i < certificates.length; i++) {
+    // Get all the text inside the current certificate
+    // Convert the text to lowercase to make the search case-insensitive
+    const certificateText = certificates[i].textContent.toLowerCase();
+
+    // Check if the certificate contains the text entered by the user
+    if (certificateText.includes(searchText)) {
+      // Show the certificate if it matches the search
+      certificates[i].style.display = "";
+
+      // Set found to true because a matching certificate exists
+      found = true;
+    } else {
+      // Hide the certificate if it does not match the search
+      certificates[i].style.display = "none";
+    }
+  }
+
+  // Show the "No certificates found" message if no certificate matches
+  // Otherwise, hide the message
+  noResults.style.display = found ? "none" : "block";
 });

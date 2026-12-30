@@ -60,10 +60,8 @@
               </button>
             </li>
             <li class="nav-item">
-              <button  id="themeBtn"
-              class="btn btn-outline-danger rounded-circle"
-              type="button"
-              aria-label="Toggle dark mode">
+              <button id="themeBtn" class="btn btn-outline-danger rounded-circle" type="button"
+                aria-label="Toggle dark mode">
                 🌙
               </button>
             </li>
@@ -248,80 +246,82 @@
     </div>
 
   </section>
+
   <!-- My Certificates Section -->
-  <section id="certificates" class="container py-5" >
+  <section id="certificates" class="container py-5">
 
     <h2 class="section-title text-center mb-5" id="certificatesTitle">
       My Certificates
     </h2>
+    <!-- Search Certificates -->
+    <input type="text" id="searchCertificate" placeholder="Search certificates...">
+    <button id="addCertificateBtn" class="btn">
+      Add Certificate +
+    </button>
+    <p id="noResults" style="display: none;">
+      No certificates found.
+    </p>
 
-<button id="addCertificateBtn" class="btn">
-  Add Certificate +
-</button>
+    <!-- Add Certificate Modal -->
+    <div class="modal fade" id="certificateModal" tabindex="-1">
 
+      <div class="modal-dialog modal-dialog-centered">
 
-<!-- Add Certificate Modal -->
-<div class="modal fade" id="certificateModal" tabindex="-1">
+        <div class="modal-content">
 
-  <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-header">
+            <h5 class="modal-title">Add New Certificate</h5>
 
-    <div class="modal-content">
+            <button type="button" class="btn-close" data-bs-dismiss="modal">
+            </button>
+          </div>
 
-      <div class="modal-header">
-        <h5 class="modal-title">Add New Certificate</h5>
+          <div class="modal-body">
 
-        <button type="button"
-                class="btn-close"
-                data-bs-dismiss="modal">
-        </button>
-      </div>
+            <form id="certificateForm">
 
-      <div class="modal-body">
+              <label>Certificate Name:</label>
+              <input type="text" id="certName" class="form-control mb-3" required>
 
-        <form id="certificateForm">
+              <label>Instructor:</label>
+              <input type="text" id="instructor" class="form-control mb-3" required>
 
-          <label>Certificate Name:</label>
-          <input type="text" id="certName" class="form-control mb-3" required>
+              <label>Date:</label>
+              <input type="date" id="certDate" class="form-control mb-3" required>
 
-          <label>Instructor:</label>
-          <input type="text" id="instructor" class="form-control mb-3" required>
+              <label>Platform:</label>
+              <input type="text" id="platform" class="form-control mb-3" required>
 
-          <label>Date:</label>
-          <input type="date" id="certDate" class="form-control mb-3" required>
+              <label>Certificate Image URL:</label>
+              <input type="text" id="certImage" class="form-control mb-3" required>
 
-          <label>Platform:</label>
-          <input type="text" id="platform" class="form-control mb-3" required>
+              <label>Certificate Link:</label>
+              <input type="url" id="certLink" class="form-control mb-3">
 
-          <label>Certificate Image URL:</label>
-          <input type="text" id="certImage" class="form-control mb-3" required>
+              <button type="submit" class="btn btn-primary">
+                Save Certificate
+              </button>
 
-          <label>Certificate Link:</label>
-          <input type="url" id="certLink" class="form-control mb-3">
+            </form>
 
-          <button type="submit" class="btn btn-primary">
-            Save Certificate
-          </button>
+          </div>
 
-        </form>
+        </div>
 
       </div>
 
     </div>
 
-  </div>
 
-</div>
+    <div class="row justify-content-center" id="certificatesList">
 
-
-    <div class="row justify-content-center" id="certificatesList" >
-
-      <div class="Fundamentals col-12 col-md-8 col-lg-6"  data-static-id="c-fundamentals">
+      <div class="Fundamentals col-12 col-md-8 col-lg-6" data-static-id="c-fundamentals">
 
         <div class="card project-card h-100">
           <div class="card-body text-center">
             <button class="btn btn-danger mt-3 delete-static-certificate">
               Delete Certificate
-          </button>
+            </button>
 
             <h3 class="card-title" id="certificates1">C Fundamentals</h3>
 
@@ -334,7 +334,7 @@
             </div>
 
             <div class="card mb-3" id="C5">
-              <div class="card-body" >
+              <div class="card-body">
                 <p class="card-text" id="certificates3">
                   Date: December 16, 2026
                 </p>
@@ -343,7 +343,7 @@
 
             <div class="card mb-3" id="C4">
               <div class="card-body">
-                
+
                 <p class="card-text" id="certificates4">
                   Platform: Coddy.tech
                 </p>
@@ -358,7 +358,7 @@
               class="btn btn-a">
               View Certificate
             </a>
-           
+
           </div>
         </div>
 
@@ -369,11 +369,11 @@
           <div class="card-body text-center">
             <button class="btn btn-danger mt-3 delete-static-certificate">
               Delete Certificate
-          </button>
+            </button>
             <h3 class="card-title" id="certificatesCsharpTitle">C# Fundamentals</h3>
 
             <div class="card mb-3" id="C1">
-              <div class="card-body" >
+              <div class="card-body">
                 <p class="card-text" id="certificates5">
                   Instructor: Kevin Spektor (CTO)
                 </p>
@@ -403,7 +403,7 @@
               class="btn btn-a">
               View Certificate
             </a>
-            
+
           </div>
         </div>
 
