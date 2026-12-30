@@ -583,3 +583,31 @@ searchCertificate.addEventListener("input", function () {
   // Otherwise, hide the message
   noResults.style.display = found ? "none" : "block";
 });
+
+// =====================================
+// Back to Top Button
+// =====================================
+
+// Get the Back to Top button from HTML
+const backToTopBtn = document.getElementById("backToTop");
+
+// Show or hide the button when scrolling
+window.addEventListener("scroll", function () {
+  // Check the vertical scroll position
+  if (window.scrollY > 300) {
+    // Show the button
+    backToTopBtn.style.display = "block";
+  } else {
+    // Hide the button
+    backToTopBtn.style.display = "none";
+  }
+});
+
+// Scroll to the top when the button is clicked
+backToTopBtn.addEventListener("click", function () {
+  // Smoothly return to the top of the page
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth",
+  });
+});

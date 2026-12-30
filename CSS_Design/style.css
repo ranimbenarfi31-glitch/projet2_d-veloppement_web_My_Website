@@ -399,9 +399,37 @@ header {
   border-color: #d63384;
   box-shadow: 0 0 8px rgba(214, 51, 132, 0.25);
 }
+
 #noResults {
   color: #d63384;
   text-align: center;
   font-weight: bold;
   margin-top: 15px;
+}
+
+/* =====================================
+   Back to Top Button
+===================================== */
+
+#backToTop {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(135deg, #d63384, #e83e8c);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 25px;
+  cursor: pointer;
+  display: none;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+#backToTop:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(214, 51, 132, 0.3);
 }
